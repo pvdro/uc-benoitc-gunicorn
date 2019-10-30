@@ -75,6 +75,7 @@ History
 .. toctree::
    :titlesonly:
 
+   2018-news
    2017-news
    2016-news
    2015-news
