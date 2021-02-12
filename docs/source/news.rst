@@ -2,8 +2,8 @@
 Changelog
 =========
 
-21.0 - Unreleased
-=================
+20.1.0 - 2021-02-12
+===================
 
 - document WEB_CONCURRENCY is set by, at least, Heroku
 - capture peername from accept: Avoid calls to getpeername by capturing the peer name returned by accept
