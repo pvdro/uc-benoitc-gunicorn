@@ -2,10 +2,22 @@
 Changelog
 =========
 
-21.0.0 - 2023-07-11
+21.0.0 - 2023-07-17
 ===================
 
-- TBD
+- support python 3.11
+- fix gevent and eventlet workers
+- fix threads support (gththread): improve performance and unblock requests
+- SSL: noaw use SSLContext object
+- HTTP parser: miscellaneous fixes
+- remove unecessary setuid calls
+- fix testing
+- improve logging
+- miscellaneous fixes to core engine
+
+*** RELEASE NOTE ***
+
+We made this release major to start our new release cycle. More info will be provided on our discussion forum.
 
 History
 =======
@@ -13,6 +25,7 @@ History
 .. toctree::
    :titlesonly:
 
+   2023-news
    2021-news
    2020-news
    2019-news
