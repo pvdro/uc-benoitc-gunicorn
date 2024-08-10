@@ -2,7 +2,7 @@
 Changelog
 =========
 
-23.0.0 - unreleased
+23.0.0 - 2024-08-10
 ===================
 
 - minor docs fixes (:pr:`3217`, :pr:`3089`, :pr:`3167`)
@@ -65,7 +65,8 @@ History
 
 .. toctree::
    :titlesonly:
-
+   
+   2024-news
    2023-news
    2021-news
    2020-news
